@@ -1,0 +1,4 @@
+- Never compile or render on this PC. Use GitHub Actions through the gh CLI.
+- Base new films on https://github.com/petergpt/cpp-3d-styles (read AGENTS.md).
+- Put the new film's code in film/, with film/run.sh writing the MP4 to film/clips/.
+- Render one test frame on GitHub and show it to me before the full render.
